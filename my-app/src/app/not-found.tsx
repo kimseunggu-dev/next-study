@@ -1,0 +1,16 @@
+"use client";
+
+import { usePathname } from "next/navigation"
+
+export default function NotFound() {
+    const pathname = usePathname();
+    const productId = pathname.split("/")[2];
+    const reviewId = pathname.split("/")[4];
+    return (
+        <div>
+            <h2>404 페이지</h2>
+            <p>could not find requested resource</p>
+            <p>review {productId} and {reviewId}</p>
+        </div>
+    )
+}
